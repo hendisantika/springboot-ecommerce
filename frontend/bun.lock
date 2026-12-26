@@ -5,7 +5,7 @@
     "": {
       "name": "frontend",
       "dependencies": {
-        "@angular/common": "^22.3.3",
+        "@angular/common": "^22.3.4",
         "@angular/compiler": "^22.3.4",
         "@angular/core": "^22.3.3",
         "@angular/forms": "^22.3.3",
@@ -39,7 +39,7 @@
 
     "@angular/cli": ["@angular/cli@22.3.2", "", { "dependencies": { "@angular-devkit/architect": "0.2203.2", "@angular-devkit/core": "22.3.2", "@angular-devkit/schematics": "22.3.2", "@inquirer/prompts": "8.8.0", "@listr2/prompt-adapter-inquirer": "4.3.4", "@modelcontextprotocol/server": "2.4.0", "@schematics/angular": "22.3.2", "jsonc-parser": "3.3.1", "listr2": "11.4.1", "npm-package-arg": "14.0.0", "parse5-html-rewriting-stream": "8.1.1", "semver": "7.8.6", "yargs": "18.2.0", "zod": "4.6.7" }, "bin": { "ng": "bin/ng.js" } }, "sha512-PLNATH/Dnd9Tx/AzjYH6eFm3/mpk3rukNOxlgA+n8xmYTPeDvsYqR37yAY7/RzJn07QDapMS1ovYdy6TOcVLpQ=="],
 
-    "@angular/common": ["@angular/common@22.3.3", "", { "dependencies": { "tslib": "^2.3.0" }, "peerDependencies": { "@angular/core": "22.3.3", "rxjs": "^6.5.3 || ^7.4.0" } }, "sha512-MfxzPjvdgEt56hPJQyBHsBZeIF5v8stQTgpLptf000B/6mmt5LVI6R99d46qexEAmdaYCoIX7X4NMY+iZoNtlA=="],
+    "@angular/common": ["@angular/common@22.3.4", "", { "dependencies": { "tslib": "^2.3.0" }, "peerDependencies": { "@angular/core": "22.3.4", "rxjs": "^6.5.3 || ^7.4.0" } }, "sha512-nivKOQs7Pq7uGhhGm06C8lgGxsbHHXocwNoMLnFeQwgMgr32oIvDyHBW06EOA31L1SDnea3a6mRbFWW4wo0n1A=="],
 
     "@angular/compiler": ["@angular/compiler@22.3.4", "", { "dependencies": { "tslib": "^2.3.0" } }, "sha512-CRW1Ce7HFJzW35JHdK5YDwbvKN8I3sFs8liGN/eAWVqqWr9goCDKGRm6TRtRlmTHWNJhfsjkBhGDKIF9hM8prQ=="],
 
