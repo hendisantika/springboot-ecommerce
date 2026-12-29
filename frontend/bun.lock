@@ -8,7 +8,7 @@
         "@angular/common": "^22.3.3",
         "@angular/compiler": "^22.3.4",
         "@angular/core": "^22.3.3",
-        "@angular/forms": "^22.3.3",
+        "@angular/forms": "^22.3.4",
         "@angular/platform-browser": "^22.3.3",
         "@angular/router": "^22.3.4",
         "bootstrap": "^5.3.9",
@@ -47,7 +47,7 @@
 
     "@angular/core": ["@angular/core@22.3.3", "", { "dependencies": { "tslib": "^2.3.0" }, "peerDependencies": { "@angular/compiler": "22.3.3", "rxjs": "^6.5.3 || ^7.4.0", "zone.js": "~0.15.0 || ~0.16.0" }, "optionalPeers": ["@angular/compiler", "zone.js"] }, "sha512-ZjYy8TiFYBS+yXAut9zFMYUj4s5G6Mv3RoWztG+D9Ls8eD/a8wQML+cNLghiHWXOfWRr4nBe/c+U4xRdttTFEw=="],
 
-    "@angular/forms": ["@angular/forms@22.3.3", "", { "dependencies": { "@standard-schema/spec": "^1.0.0", "tslib": "^2.3.0", "zod": "^4.0.10" }, "peerDependencies": { "@angular/common": "22.3.3", "@angular/core": "22.3.3", "@angular/platform-browser": "22.3.3", "rxjs": "^6.5.3 || ^7.4.0" } }, "sha512-tazx+xehMf2jQXex+dl3jOo7yajUvJ0VLTfkI2wiq2+vmI9LEvs4VTlSBL12aGQnXkeazKOSDsnmhxARLbHU0w=="],
+    "@angular/forms": ["@angular/forms@22.3.4", "", { "dependencies": { "@standard-schema/spec": "^1.0.0", "tslib": "^2.3.0", "zod": "^4.0.10" }, "peerDependencies": { "@angular/common": "22.3.4", "@angular/core": "22.3.4", "@angular/platform-browser": "22.3.4", "rxjs": "^6.5.3 || ^7.4.0" } }, "sha512-H+PhQ0TL3ElGhiIYeqmOjrflmVSoq+z4NUJizUXWg9p9GIIUWaJS/t2TLcCZvU8o0W1lbvUntoTlp8rrRYjl0g=="],
 
     "@angular/platform-browser": ["@angular/platform-browser@22.3.3", "", { "dependencies": { "tslib": "^2.3.0" }, "peerDependencies": { "@angular/animations": "22.3.3", "@angular/common": "22.3.3", "@angular/core": "22.3.3" }, "optionalPeers": ["@angular/animations"] }, "sha512-JDBPFi8OWIFw6+2F2pe/KD7OG7DvXLS73pt4zO/KjBB31jBDGpIF+7W6L89LfNWtjjeAvyHfvx7c1TbatikMKQ=="],
 
